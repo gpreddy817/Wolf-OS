@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+* {
+  cursor: default;
+}
+
+::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+.glass-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+  padding: 10px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  color: white;
+  transition: all 0.2s;
+}
+
+.glass-btn:hover {
+  background: rgba(255,255,255,0.25);
+}
+
+.glass-orb {
+  background: radial-gradient(circle at top left, rgba(255,255,255,0.2), rgba(255,255,255,0.05));
+  backdrop-filter: blur(40px);
+}
