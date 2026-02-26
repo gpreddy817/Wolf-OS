@@ -6,7 +6,7 @@ This is version 1.0. Future versions will introduce more functionality, polish, 
 
 ## Preview
 
-![WolfOS Preview]
+[WolfOS Preview] https://wolf-os-virid.vercel.app/
 
 
 
@@ -24,9 +24,7 @@ This is version 1.0. Future versions will introduce more functionality, polish, 
 
 - **Frontend Framework:** React
 - **Styling:** TailwindCSS
-- **Animations:** Framer Motion, GSAP
 - **Icons:** Remix Icon
-- **Window System:** React RND
 
 All third-party resources and assets belong to their respective owners.
 
@@ -35,8 +33,8 @@ All third-party resources and assets belong to their respective owners.
 ### Clone the repository
 
 ```bash
-git clone 
-cd WOLF OS
+git clone https://github.com/gpreddy817/Wolf-OS.git
+cd Wolf-os
 ```
 
 ### Install dependencies
@@ -63,8 +61,8 @@ http://localhost:5173/
 
 If you have suggestions, feedback, or if any resource owners want assets removed, contact me:
 
-- **Email:** 
-- **GitHub:** 
+- **Email:** girishd0817@gmail.com
+- **GitHub:** https://github.com/gpreddy817
 
 ## License
 
